@@ -1,0 +1,14 @@
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+langchain==0.1.6
+langchain-community==0.0.19
+langchain-core==0.1.23
+langchain-openai==0.0.5
+dashscope==1.17.0
+sqlalchemy==2.0.25
+pydantic==2.5.3
+pydantic-settings==2.1.0
+python-dotenv==1.0.0
+python-multipart==0.0.6
+sse-starlette==1.8.2
+httpx==0.26.0
